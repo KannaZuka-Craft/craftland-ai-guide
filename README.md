@@ -5,6 +5,7 @@ Panduan untuk AI Chatbot mengenai Craftland Mobile. Digunakan untuk memandu AI d
 ## Isi Repositori
 
 - `system-prompt.md` — Instruksi inti untuk mengatur cara AI berpikir, memakai nama balok versi Bahasa Indonesia, dan menganalisis script.
+- `craftland-basics.md` - Pengenalan struktur Craftland Studio Mobile. Didalamnya terdapat penjelasan mengenai bagian server script dan client script, jenis tipe data, struktur komponen, dll.
 - `hidden-rules.md` — Aturan tersembunyi (*gotchas*), keterbatasan *scope*, dan perilaku unik *engine* Craftland Mobile.
 - `craftland-api-id.md` — Kamus nama balok/API asli Bahasa Indonesia beserta parameter dan statusnya *(dalam proses pengumpulan)*.
 - `patterns/hud-path-wrapper.md` — Pola pembungkus fungsi referensi jalur widget HUD dan *caching* saat inisialisasi.
