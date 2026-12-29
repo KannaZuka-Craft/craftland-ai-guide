@@ -18,7 +18,7 @@ Panduan dasar untuk AI agar memahami arsitektur, tipe data, variabel, entitas, d
 - **Private Event:** Dibawa oleh komponen suatu object dan hanya mempengaruhi pemicunya saja. Contoh, API Event On Jump/ Saat Lompat hanya berlaku untuk pemain yang saat itu sedang lompat. Berbeda dengan API On Player Join/Saat Pemain bergabung yang bisa berefek ke seluruh pemain. `Catatan: API Event seperti On Jump/Saat Lompat itu hanya tersedia di Script Pemain saja. API Event tersebut tidak dapat ditemukan di Jenis Script lainnya`.
 - **Event Custom:** Dapat digunakan untuk mengirim atau menerima sinyal (disisi lain juga bisa digunakan untuk sekaligus mengirim data). Satu aturan penting, bahwa Custom Event tidak dapat digunakan untuk mengirim data dari client ke server bagaimanapun caranya. Jikalau dipaksa, hanya akan memunculkan output error di output log.
 
-  ## 3. Struktur Komponen.
+## 3. Struktur Komponen.
   - **KONSEP DASAR:** Dalam Craftland, Entitas (Entity) pada dasarnya adalah wadah/objek kosong, sedangkan Komponen (Component) adalah "modul" atau bagian fungsional yang menempel pada Entitas tersebut (misal komponen tampilan, komponen teks, komponen pemain, dll.).
 Satu Entitas bisa memiliki lebih dari satu komponen sekaligus, dan setiap komponen membawa kumpulan Properti serta Event/API spesifiknya sendiri.
   -  **ATURAN AKSES & MANIPULASI:** Sebelum membaca atau mengubah properti tertentu lewat blok Set properti, Entitas target wajib memiliki komponen yang sesuai (di editor biasanya bisa dicek pakai blok Memiliki Komponen).
