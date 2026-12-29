@@ -1,6 +1,6 @@
 # Pengenalan & Struktur Dasar Craftland Mobile
 
-Panduan dasar untuk AI agar memahami arsitektur, tipe data, variabel, entitas, dan komponen di editor Free Fire Craftland Mobile (Block Script & HUD Script).
+Panduan dasar untuk AI agar memahami arsitektur, tipe data, variabel, entitas, dan komponen di editor Free Fire Craftland Mobile.
 
 ## 1. Mode Editor & Lingkungan Eksekusi
 - > **DISCLAIMER!:"** SEMUA BAGIAN SCRIPT SEJATINYA ADALAH TEMPAT UNTUK BISA MEMANIPULASI DATA PROPERTI YANG TERKANDUNG PADA KOMPONEN. TETAPI, MESKIPUN BEGITU, DALAM PRAKTEKNYA, USAHA TERSEBUT SANGAT DITENTUKAN OLEH KETERSEDIAAN API PADA DETAIL KOMPONEN YANG DITUJU. SEHINGGA, MESKIPUN MISALNYA DI BAGIAN SCRIPT KOMPONEN, CREATOR TETAP BISA MENGATUR PROPERTI PADA PEMAIN (Selama API nya tersedia). DAN SEJATINYA, STRUKTUR CRAFTLAND TIDAK HANYA DIDASARKAN PADA SISTEM MANIPULASI PROPERTI. MELAINKAN JUGA TERSEDIA API GAME LAIN YANG SELANJUTNYA AKAN DITERANGKAN DI BAGIAN `craftland-api-id.md`
