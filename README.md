@@ -20,3 +20,11 @@ Panduan untuk AI Chatbot mengenai Craftland Mobile. Digunakan untuk memandu AI d
 ## Status
 
 Masih disusun bertahap berdasarkan uji coba langsung di editor Craftland Mobile.
+
+## Credits 
+
+Repository ini dibuat oleh seorang Creator Craftland asal Indonesia dengan Nickname KannaZuka. Semoga Repo ini bisa membantu kalian dalam membuat script didalam Craftland.
+
+## Terakhir kali diubah
+
+Selasa, 29 Desember 2026
