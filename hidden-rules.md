@@ -1,7 +1,7 @@
 # Hidden Rules & Gotchas Craftland Mobile
 
 Catatan perilaku tersembunyi dan batasan *engine* Free Fire Craftland (Block Script / HUD Script) di editor Mobile.
-Terakhir diperbarui: Desember 2026.
+
 
 ## 1. Tipe Data & Aritmatika
 
