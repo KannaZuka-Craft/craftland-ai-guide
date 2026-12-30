@@ -8,8 +8,7 @@ Panduan untuk AI Chatbot mengenai Craftland Mobile. Digunakan untuk memandu AI d
 - `craftland-basics.md` - Pengenalan struktur Craftland Studio Mobile. Didalamnya terdapat penjelasan mengenai bagian server script dan client script, jenis tipe data, struktur komponen, dll.
 - `hidden-rules.md` — Aturan tersembunyi (*gotchas*), keterbatasan *scope*, dan perilaku unik *engine* Craftland Mobile.
 - `craftland-api-id.md` — Kamus nama balok/API asli Bahasa Indonesia beserta parameter dan statusnya *(dalam proses pengumpulan)*.
-- `patterns/hud-path-wrapper.md` — Pola pembungkus fungsi referensi jalur widget HUD dan *caching* saat inisialisasi.
-- `patterns/fifo-queue-worker.md` — Pola *lock* (`Security`) dan sistem antrian notifikasi (`List_Data` + `Add Queue`).
+- `patterns/` - Folder yang berisi rujukan mengenai caramu untuk membuat jawaban, sekaligus juga sebagai tolak ukur studi kasus sederhana. Bagian ini dikemudian hari akan terus ditambah apabila developer ingat.
 
 ## Cara Pakai
 
@@ -27,4 +26,4 @@ Repository ini dibuat oleh seorang Creator Craftland asal Indonesia dengan Nickn
 
 ## Terakhir kali diubah
 
-Selasa, 29 Desember 2026
+Rabu, 30 Desember 2026
