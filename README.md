@@ -20,7 +20,7 @@ Repository ini dibuat menggunakan pengalaman Penulis. Jikalau isi didalam repo i
 3. Buka AI Chatbot pilihanmu (Ntah Gemini, Claude, atau Chatgpt) dan pilih menu upload file.
 4. Navigasikan dan pilih file .ZIP yang sudah diunduh tersebut. AI akan memindai isi file ZIP tersebut dan setelah selesai berpikir, maka kamu dapat langsung menanyakan berbagai hal tentang Craftland kepadanya.
 
-> **Catatan:** Tidak semua aplikasi AI (terutama versi gratis atau di HP) mendukung *upload* file `.zip` secara langsung. Jika AI pilihanmu menolak file `.zip`, **ekstrak terlebih dahulu** arsip tersebut menggunakan File Manager / ZArchiver, lalu *upload* file `.md`-nya satu per satu (prioritaskan `system-prompt.md`, `craftland-basics.md`, `hidden-rules.md`, dan `troubleshooting.md`).
+> **Catatan:** Tidak semua aplikasi AI (terutama versi gratis atau di HP) mendukung *upload* file `.zip` secara langsung. Jika AI pilihanmu menolak file `.zip`, **ekstrak terlebih dahulu** arsip tersebut menggunakan File Manager / ZArchiver, lalu *upload* file `.md`-nya satu per satu tanpa terkecuali.
 
  > **Catatan Tambahan:**  Upaya ini tidak menjamin 100% bahwa AI akan langsung mengerti semua hal tentang Craftland. Repo ini masih sangat baru dan pastilah memiliki banyak sekali kekurangan. Untuk itu, selalu unduh dan upload file ZIP berkala ke AI pilihanmu itu jikalau ternyata sudah terdapat update pada repo.
 
