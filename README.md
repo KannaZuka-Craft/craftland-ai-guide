@@ -1,6 +1,8 @@
 # craftland-ai-guide
 
-Panduan untuk AI Chatbot mengenai Craftland Mobile. Digunakan untuk memandu AI dalam membuat dan menjawab berbagai pertanyaan mengenai Craftland Mobile (Block Script & HUD Script).
+Panduan untuk AI Chatbot mengenai Craftland Mobile. Digunakan untuk memandu AI dalam membuat dan menjawab berbagai pertanyaan mengenai Craftland Mobile.
+
+Repository ini dibuat menggunakan pengalaman Penulis. Jikalau isi didalam repo ini tidak sesuai dengan fakta dilapangan, tolong beritahu Penulis. Detail lebih lengkapnya di bagian *Credit mengenai Penulis*.
 
 ## Isi Repositori
 
