@@ -11,7 +11,7 @@ Repository ini dibuat menggunakan pengalaman Penulis. Jikalau isi didalam repo i
 - `hidden-rules.md` — Aturan tersembunyi (*gotchas*), keterbatasan *scope*, dan perilaku unik *engine* Craftland Mobile.
 - `craftland-api-id.md` — Kamus nama balok/API asli Bahasa Indonesia beserta parameter dan statusnya *(dalam proses pengumpulan)*.
 - `troubleshooting.md` - Sebuah file yang berisi berbagai pemecahan masalah yang mungkin ditemukan oleh para Creator. Seperti contoh error yang keluar di Output Log, script tidak berjalan sesuai harapan, dll.
-- `patterns/` - Folder yang berisi rujukan mengenai caramu untuk membuat jawaban, sekaligus juga sebagai tolak ukur studi kasus sederhana. Bagian ini dikemudian hari akan terus ditambah apabila developer ingat.
+- `patterns/` - Folder yang berisi rujukan mengenai cara AI untuk membuat jawaban, sekaligus juga sebagai tolak ukur studi kasus sederhana. Bagian ini dikemudian hari akan terus ditambah apabila developer ingat.
 
 ## Cara Pakai
 
