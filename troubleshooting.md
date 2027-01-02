@@ -3,6 +3,15 @@ File ini disusun berdasarkan pengalaman penulis. Jikalau terdapat interaksi yang
 
 ---
 
+## Tidak mendapatkan *Kode Singkat* map.
+Hal ini terjadi karena creator belum memenuhi persyaratan untuk mendapatkan *Kode Singkat* map. Di Craftland sendiri, setidaknya ada dua cara yang harus dilakukan Creator apabila menemui masalah ini.
+
+- 1. **Buat `Cover Image` pada map.**
+- 2. **Buat deskripsi map yang baik, niat, dan cukup panjang.**
+
+Seharusnya dengan melakukan dua hal tersebut, Creator seharusnya bisa mendapatkan *Kode Singkat* untuk mempermudah mencari map kalian.
+> **Catatan:** Penulis sendiri masih menemukan kondisi masalah yang bahkan setelah memenuhi dua aturan tersebut, tetapi map Penulis masih belum juga mendapatkan *Kode Singkat* map. Biasanya dalam kurun 1×24 Jam, Creator seharusnya sudah mendapatkan *Kode Singkat* yang diinginkan yang dikirim di mail Creator. Tetapi, pada kasus langka seperti Penulis, Penulis sendiri tidak memiliki pilihan lain selain menyalin file map tersebut lalu menguopload ulang mapnya dengan memenuhi dua aturan diatas. Dan barulah, *Kode Singkat* akhirnya didapatkan.
+
 ## Notifikasi Error saat berusaha mengupdate map.
 Error yang dimaksud disini adalah error yang ditemukan ketika berusaha mengupdate map, tapi gagal karena adanya alasan tertentu. Deskripsi mengenai error tersebut adalah; `Map ini masih memiliki masalah yang belum terselesaikan, silakan edit dan coba lagi`. Error ini sendiri biasanya terjadi bagian enum `string` karena adanya kata-kata yang dilarang. Tapi, disisi lain, trigger error ini juga bisa ditemukan saat di bagian script tertentu dan atau lebih jarang lagi terjadi di Asset yang pemain unduh dari toko asset. Untuk cara mengatasinya, terbagi menjadi dua hal;
 
@@ -23,7 +32,6 @@ Sebenarnya ada banyak sekali jenis error di studio. Tetapi, karena pengalaman Pe
 > *Catatan:* Cara untuk mengatasi  masalahnya sangat amat bergantung dengan ada atau tidaknya tombol *edit* bergaris bawah emas disebelah kanan *Output Log*. Jikalau ternyata ada, maka, hal ini jauh lebih mudah di-fix. Karena Creator bisa langsung ke tempat error tersebut terjadi. Namun jika tidak, maka penulis sendiri memiliki keterbatasan pengalaman mengenai jalan keluarnya. Satu-satunya jalan keluar untuk situasi seperti ini adalah dengan melepas satu bagian logika dibawah API `Event` dan lalu melakukan test satu-satu dengan melakukan debugging. Jika error berhenti, atau frekuensi keluarnya log error berkurang, maka bisa dipastikan dibagian itulah yang bermasalah. Namun jika tidak, maka creator harus terus mengulangi langkah ini hingga menemukannya.
 
 - **Entitas adalah null saat memperoleh atau mengatur propertinya.** Error jenis biasanya berhubungan dengan ketidaksinkronan antara logika script saat proses iterasi berjalan. Ntah misalnya saat berusaha untuk untuk mengakses properti yang dituju, tetapi, entitas yang dituju hilang/null. Biasanya, error jenis ini berhubungan dengan API `Set Properti` dan `Dapatkan Properti`. Cara untuk mengatasi masalahnya sangat amat bergantung dengan ada atau tidaknya tombol *edit* bergaris bawah emas disebelah kanan *Output Log*. Jikalau ternyata ada, maka, hal ini jauh lebih mudah di-fix. Karena Creator bisa langsung ke tempat error tersebut terjadi. Namun jika tidak, untuk error jenis ini, maka penulis sama sekali tidak memiliki jalan keluarnya selain teknik *Brute-Force* diatas.
-<<<<<<< HEAD
 - **Daftar index diluar jangkauan:`int`.** Error jenis ini terjadi ketika sebuah operasi logika berusaha untuk mengakses data index dari list yang dimasukkan, tapi ternyata, panjang
 dari `Daftar/List` tidak seluas/sepanjang itu. Cara mengatasi masalah ini sendiri sangat amat bergantung dengan operasi logika yang dijalankan. Karena di setiap kali kasus ini terjadi, bisa terjadi dimana saja. Oleh karena itu, Penulis tidak memberikan contoh mengenai error tersebut. Karena takut menimbulkan kesalahpahaman.
 - **API tidak dibutuhkan.** Salah satu error yang menurut Penulis sangat `mengesalkan` karena error ini terjadi akibat murni dari update patch major OB Free Fire ke patch berikutnya. Error ini bisa terjadi karena Tim Internal Craftland Pusat mengganti atau menghilangkan API lama tersebut. Sehingga bisa menimbulkan API yang sebelumnya normal-normal saja, menjadi terdeprecated. Alias, tidak lagi berlaku atau digunakan lagi. Untuk solusi atas masalah ini sama sekali tidak ada karena level masalah ini sudah menyentuh dasar engine Craftland itu sendiri. Creator diberi dua pilihan, yakni menghapus API tersebut dari logika Event atau jikalau ternyata Garena sudah memiliki gantinya, maka Creator harus bermigrasi ke API yang baru. Selain itu, tidak ada lagi pilihan.

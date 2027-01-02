@@ -13,3 +13,5 @@ Di Craftland sendiri ada beberapa kata-kata yang mungkin kita tidak duga tapi te
 4. `Peti`
 5. `Tiktok`
 6. `Cewe`
+> **Catatan:** Karena ada kata `ewe`.
+7. `Sosial`
