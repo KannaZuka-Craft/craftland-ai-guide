@@ -5,7 +5,7 @@ Di Craftland sendiri ada beberapa kata-kata yang mungkin kita tidak duga tapi te
 ===
 
 1. `Kill`
-> **Catatan:** Untuk kata ini tidak selalu konsisten di semua tempat errrornya. Tapi sebaiknya, tetap hindari kata ini. Lebih baik gunakan padanan kata lain seperti kata `Eliminasi`.
+> **Catatan:** Untuk kata ini tidak selalu konsisten di semua tempat errornya. Tapi sebaiknya, tetap hindari kata ini. Lebih baik gunakan padanan kata lain seperti kata `Eliminasi`.
 2. `Banjir`
 > **Catatan:** Kata ini dilarang karena terdapat kata *kasar* lain yang berada didalam katanya. Yakni kata `anjir`.
 3. `Cuman`
