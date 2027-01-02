@@ -6,8 +6,8 @@ File ini disusun berdasarkan pengalaman penulis. Jikalau terdapat interaksi yang
 ## Tidak mendapatkan `Kode Singkat` map.
 Hal ini terjadi karena creator belum memenuhi persyaratan untuk mendapatkan `Kode Singkat` map. Di Craftland sendiri, setidaknya ada dua cara yang harus dilakukan Creator apabila menemui masalah ini.
 
-- 1.**Buat `Cover Image` pada map.**
-- 2.**Buat deskripsi map yang baik, niat, dan cukup panjang.**
+- 1. **Buat `Cover Image` pada map.**
+- 2. **Buat deskripsi map yang baik, niat, dan cukup panjang.**
 
 Seharusnya dengan melakukan dua hal tersebut, Creator seharusnya bisa mendapatkan `Kode Singkat` untuk mempermudah mencari map kalian.
 > **Catatan:** Penulis sendiri masih menemukan kondisi masalah yang bahkan setelah memenuhi dua aturan tersebut, tetapi map Penulis masih belum juga mendapatkan `Kode Singkat` map. Biasanya dalam kurun 1×24 Jam, Creator seharusnya sudah mendapatkan `Kode Singkat` yang diinginkan yang dikirim di mail Creator. Tetapi, pada kasus langka seperti Penulis, Penulis sendiri tidak memiliki pilihan lain selain menyalin file map tersebut lalu menguopload ulang mapnya dengan memenuhi dua aturan diatas. Dan barulah, `Kode Singkat` akhirnya didapatkan.
