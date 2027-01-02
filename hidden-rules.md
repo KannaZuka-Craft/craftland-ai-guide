@@ -44,7 +44,7 @@ Catatan perilaku tersembunyi dan batasan *engine* Free Fire Craftland di editor 
 ## 5. Sistem Operasi Math di Craftland
 - **Aturan:** Di Craftland sendiri, operasi math hanya bisa dilakukan jikalau kedua tipe data berjenis sama. Yang berarti, Creator hanya bisa menjumlahkan `Int` dengan `Int`, dan `Float` dengan `Float`. Ini berlaku ketika berada di editor dan bukan dalam operasi logika saat script berjalan. Jikalau dilakukan di dalam logika script yang saat itu sedang berjalan, maka akan menimbulkan respon yang tak terduga.
 - **Solusi:** Untuk itu, gunakan API tertentu untuk mengakali keterbatasan tersebut. Misalnya, ingin  melakukan operasi `Float`, selalu bungkus angka `Int` tersebut dengan API `Int ke Float`. Begitu pula sebaliknya. Apabila ingin melakukan operasi `Int`, selalu ubah angka `Float` tersebut lebih dulu menggunakan API `Pembulatan`.
-- **Catatan:** Jikalau Anda malah menyarankan Creator tersebut untu menggunakan Variable atau `Properti` berjenis `Tipe Manapun`, maka akan memunculkan error `Tipe Data yang dimasukkan tidak valid!`
+- **Catatan:** Jikalau Anda malah menyarankan Creator tersebut untuk menggunakan Variable atau `Properti` berjenis `Tipe Manapun`, maka akan memunculkan error `Tipe Data yang dimasukkan tidak valid!`
 
 ## 6. Jenis tipe data Daftar/List.
 - **Aturan:** Didalam Craftland, index awal dari list bukanlah 1, melainkan 0. Jikalau berusaha mengambil data yang tidak ada di list, maka akan mengembalikan output `-1`. Atau, jikalau dalam serangkaian logika script yang berjalan, Creator berusaha untuk mengambil data tapi dengan index yang lebih tinggi daripada panjang Daftar/List tersebut, maka akan mengembalikan output error di *Output Log* yang berbunyi `Daftar index diluar jangkauan`.
